@@ -1,0 +1,26 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.2.0, pluggy-1.7.0 -- /usr/bin/python
+cachedir: .pytest_cache
+rootdir: /home/claude/proj
+configfile: pytest.ini
+testpaths: tests
+plugins: platformdirs-4.13.0
+collecting ... collected 15 items
+
+tests/test_transformer.py::test_padding_mask_marks_only_pad_tokens PASSED [  6%]
+tests/test_transformer.py::test_look_ahead_mask_is_strictly_upper_triangular PASSED [ 13%]
+tests/test_transformer.py::test_attention_weights_are_a_distribution_and_respect_mask PASSED [ 20%]
+tests/test_transformer.py::test_multi_head_attention_shapes PASSED       [ 26%]
+tests/test_transformer.py::test_d_model_must_divide_by_num_heads PASSED  [ 33%]
+tests/test_transformer.py::test_positional_encoding_shape_and_range PASSED [ 40%]
+tests/test_transformer.py::test_output_shape PASSED                      [ 46%]
+tests/test_transformer.py::test_handles_variable_sequence_lengths PASSED [ 53%]
+tests/test_transformer.py::test_padding_does_not_change_output PASSED    [ 60%]
+tests/test_transformer.py::test_decoder_is_causal PASSED                 [ 66%]
+tests/test_transformer.py::test_return_attention PASSED                  [ 73%]
+tests/test_transformer.py::test_dropout_only_active_in_training PASSED   [ 80%]
+tests/test_transformer.py::test_masked_loss_ignores_padding PASSED       [ 86%]
+tests/test_transformer.py::test_masked_accuracy_ignores_padding PASSED   [ 93%]
+tests/test_transformer.py::test_lr_schedule_warms_up_then_decays PASSED  [100%]
+
+============================== 15 passed in 4.74s ==============================

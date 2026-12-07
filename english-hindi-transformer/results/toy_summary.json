@@ -1,0 +1,21 @@
+{
+  "task": "reverse a sequence of letters (length 3-10)",
+  "seed": 42,
+  "tensorflow": "2.22.0",
+  "config": {
+    "num_layers": 2,
+    "d_model": 64,
+    "num_heads": 4,
+    "d_ff": 128,
+    "dropout_rate": 0.1
+  },
+  "parameters": 173214,
+  "train_sequences": 20000,
+  "test_sequences": 1000,
+  "epochs": 15,
+  "batch_size": 64,
+  "train_seconds": 163.7,
+  "final_train_loss": 0.0176,
+  "exact_match_pct": 99.6,
+  "token_accuracy_pct": 99.79
+}
