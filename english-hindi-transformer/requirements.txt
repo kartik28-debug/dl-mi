@@ -1,7 +1,0 @@
-tensorflow>=2.16        # uses Keras 3; tested with TensorFlow 2.22
-numpy
-datasets                # Hugging Face, for OPUS-100
-sentencepiece
-sacrebleu
-matplotlib
-pytest
